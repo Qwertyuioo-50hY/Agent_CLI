@@ -1,0 +1,34 @@
+{
+  "llm": {
+    "base_url": "https://api.deepseek.com/v1",
+    "api_key": "sk-6cd9333a933046dea855a8303ddfbb36",
+    "model": "deepseek-flash",
+    "stream": true,
+    "timeout_s": 120,
+    "retries": 3,
+    "headers": {},
+    "params": {
+      "temperature": 0.2,
+      "top_p": 1,
+      "max_tokens": 8192,
+      "stream_options": { "include_usage": true }
+    }
+  },
+  "prompt": {
+    "system": "代码辅助助手，按照我的要求严格执行，只选择最容易的方案，输出的内容简短（能一段话说完就不分成多句话） ",
+    "tool_rules": "大输出会折叠为 [obs#id],需要时用 expand_obs 读取。修改已有文件优先用 edit_file。"
+  },
+  "context": {
+    "max_turns": 6,
+    "max_tokens": 48000,
+    "fold_bytes": 4096
+  },
+  "agent": {
+    "max_steps": 45,
+    "show_tool_calls": true
+  },
+  "tools": {
+    "shell": ["powershell", "-NoProfile", "-Command"],
+    "timeout_s": 300
+  }
+}

@@ -1,0 +1,13 @@
+E:\Agent_CLI\target\release\deps\quote-d8c2b6cdcd5831ec.d: E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\lib.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\ext.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\format.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\ident_fragment.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\to_tokens.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\runtime.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\spanned.rs
+
+E:\Agent_CLI\target\release\deps\libquote-d8c2b6cdcd5831ec.rlib: E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\lib.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\ext.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\format.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\ident_fragment.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\to_tokens.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\runtime.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\spanned.rs
+
+E:\Agent_CLI\target\release\deps\libquote-d8c2b6cdcd5831ec.rmeta: E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\lib.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\ext.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\format.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\ident_fragment.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\to_tokens.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\runtime.rs E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\spanned.rs
+
+E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\lib.rs:
+E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\ext.rs:
+E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\format.rs:
+E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\ident_fragment.rs:
+E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\to_tokens.rs:
+E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\runtime.rs:
+E:\Tools\Rust\cargo\registry\src\rsproxy.cn-e3de039b2554c837\quote-1.0.47\src\spanned.rs:

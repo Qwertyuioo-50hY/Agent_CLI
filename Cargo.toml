@@ -1,0 +1,17 @@
+[package]
+name = "agent-cli"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ctrlc = "3"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order", "raw_value"] }
+ureq = { version = "3", default-features = false, features = ["rustls"] }
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
+panic = "abort"
+codegen-units = 1
